@@ -1,4 +1,4 @@
-// Tempest configuration
+-- Tempest configuration
 return {
     arena = {
         pos1 = { x = -50, y = 10, z = -50 },

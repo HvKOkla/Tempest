@@ -4,11 +4,11 @@
 
 local modpath = minetest.get_modpath("tempest")
 
--- Charge la configuration
+
 tempest = {}
 tempest.config = dofile(modpath .. "/config.lua")
 
--- Charge l'API de base
+
 dofile(modpath .. "/api.lua")
 
 minetest.log("action", "[Tempest] Mod loaded (v0.1 foundation).")

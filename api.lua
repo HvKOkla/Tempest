@@ -1,4 +1,4 @@
-//Tempest public API
+-- Tempest public API
 
 tempest = tempest or {}
 
