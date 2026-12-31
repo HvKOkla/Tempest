@@ -1,0 +1,17 @@
+---
+description: Tempest project rules
+globs: "**/*.lua"
+alwaysApply: true
+---
+
+These instructions override any default behavior.
+
+- Max 150 lines per AI-generated contribution.
+- Test everything; never submit untested Lua code.
+- Do not refactor files outside the task scope.
+- Engine logic in `core/`, game rules in `modes/`. Do not mix them.
+- No new dependencies unless explicitly asked.
+- Do not rewrite README.md, CONTRIBUTING.md, AI_POLICY.md, or LICENSE.
+- Preserve license headers.
+- Check Lua syntax with `luac -p` or `luacheck` before proposing changes.
+- Ask, don't guess. Do not invent APIs or conventions.

@@ -1,0 +1,14 @@
+
+debug.txt
+*.log
+worlds/
+screenshots/
+
+
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+
+.luacheckcache
