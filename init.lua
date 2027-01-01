@@ -9,6 +9,7 @@ tempest.config = dofile(modpath .. "/config.lua")
 tempest.core = dofile(modpath .. "/core/init.lua")
 
 dofile(modpath .. "/api.lua")
+dofile(modpath .. "/commands.lua")
 
 tempest.core.init()
 
